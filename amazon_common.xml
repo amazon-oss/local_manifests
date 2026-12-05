@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="amazon-oss"
+          fetch="https://github.com/amazon-oss"
+          revision="refs/heads/lineage-18.1" />
+
+  <project path="hardware/amazon" name="android_hardware_amazon" remote="amazon-oss" />
+
+  <project path="patches" name="patches" remote="amazon-oss" />
+</manifest>

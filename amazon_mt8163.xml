@@ -18,7 +18,6 @@
   <project path="kernel/amazon/mt76x8-bt"     name="android_kernel_amazon_mt76x8-bt"     remote="amazon-oss" />
   <project path="kernel/amazon/mt76x8-wifi"   name="android_kernel_amazon_mt76x8-wifi"   remote="amazon-oss" />
 
-  <project path="hardware/amazon"          name="android_hardware_amazon"          remote="amazon-oss" />
   <project path="hardware/mediatek/mt66xx" name="android_hardware_mediatek_mt66xx" remote="amazon-oss" />
   <project path="hardware/mediatek/mt76xx" name="android_hardware_mediatek_mt76xx" remote="amazon-oss" />
 
@@ -27,6 +26,4 @@
   <project path="vendor/amazon/rook"          name="android_vendor_amazon_rook"          remote="amazon-oss" />
   <project path="vendor/amazon/crown"         name="android_vendor_amazon_crown"         remote="amazon-oss" />
   <project path="vendor/amazon/mt8163-common" name="android_vendor_amazon_mt8163-common" remote="amazon-oss" />
-
-  <project path="patches" name="patches" remote="amazon-oss" />
 </manifest>

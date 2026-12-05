@@ -1,12 +1,14 @@
 # LineageOS local manifests for Amazon devices
 
-Dependencies for building LineageOS 18.1 on the MT8163-based Amazon Echo devices.
+Dependencies for building LineageOS 18.1 on the MT8163-based Amazon Echo devices and the MT8168-based Amazon Fire tablets.
 
 Currently supporting:
 - Echo Spot 2017 - `rook`
 - Echo Show 5 2021 (2nd Gen) - `cronos`
 - Echo Show 5 2019 (1st Gen) - `checkers`
 - Echo Show 8 2019 (1st Gen) - `crown`
+- Fire HD 8 / HD 8 Plus 2020 (10th Gen) - `onyx`
+- Fire 7 2022 (12th Gen) - `quartz`
 
 ## Usage
 
@@ -44,6 +46,6 @@ Then pick a device and build, e.g.:
 
 ```bash
 . build/envsetup.sh
-breakfast lineage_cronos-userdebug   # or checkers / rook / crown
+breakfast lineage_cronos-userdebug   # or checkers / rook / crown / onyx / quartz
 mka bacon
 ```

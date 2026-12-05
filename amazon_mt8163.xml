@@ -18,6 +18,8 @@
   <project path="kernel/amazon/mt76x8-bt"     name="android_kernel_amazon_mt76x8-bt"     remote="amazon-oss" />
   <project path="kernel/amazon/mt76x8-wifi"   name="android_kernel_amazon_mt76x8-wifi"   remote="amazon-oss" />
 
+  <project path="prebuilts/linaro/linux-x86/aarch64/aarch64-linux-gnu" name="android_prebuilts_linaro_linux-x86_aarch64_aarch64-linux-gnu" remote="amazon-oss" clone-depth="1" />
+
   <project path="hardware/mediatek/mt66xx" name="android_hardware_mediatek_mt66xx" remote="amazon-oss" />
   <project path="hardware/mediatek/mt76xx" name="android_hardware_mediatek_mt76xx" remote="amazon-oss" />
 

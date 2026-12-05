@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="amazon-oss"
+          fetch="https://github.com/amazon-oss"
+          revision="refs/heads/lineage-24.0" />
+
+  <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="amazon-oss" />
+
+  <project path="hardware/amazon" name="android_hardware_amazon" remote="amazon-oss" />
+  <project path="hardware/mediatek" name="LineageOS/android_hardware_mediatek" />
+</manifest>

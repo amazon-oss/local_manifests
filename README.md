@@ -4,7 +4,7 @@ Dependencies for building LineageOS 24.0 on the MT8168 and MT8188-based Amazon F
 
 Currently supporting:
 - Fire Max 11 2023 (13th Gen) - `sunstone`
-- Fire HD 8 / HD 8 Plus 2020 (10th Gen) - `onyx`
+- Fire HD 8 / HD 8 Plus 2020 (10th Gen) - `onix`
 - Fire 7 2022 (12th Gen) - `quartz`
 
 ## Usage
@@ -34,6 +34,6 @@ Then build:
 
 ```bash
 . build/envsetup.sh
-breakfast sunstone   # or onyx / quartz
+breakfast sunstone   # or onix / quartz
 mka bacon
 ```

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="amazon-oss"
+          fetch="https://github.com/amazon-oss"
+          revision="refs/heads/cm-14.1" />
+
+  <project path="device/amazon/tank" name="android_device_amazon_tank" remote="amazon-oss" />
+
+  <project path="device/amazon/mt8127-common" name="android_device_amazon_mt8127-common" remote="amazon-oss" />
+
+  <project path="kernel/amazon/mt8127" name="android_kernel_amazon_mt8127" remote="amazon-oss" />
+
+  <project path="vendor/amazon/tank"          name="android_vendor_amazon_tank"          remote="amazon-oss" />
+  <project path="vendor/amazon/mt8127-common" name="android_vendor_amazon_mt8127-common" remote="amazon-oss" />
+</manifest>

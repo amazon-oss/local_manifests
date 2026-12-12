@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="amazon-oss"
+          fetch="https://github.com/amazon-oss"
+          revision="refs/heads/cm-14.1" />
+
+  <project path="vendor/google/atv" name="proprietary_vendor_google_atv" remote="amazon-oss" revision="refs/heads/main" />
+</manifest>
